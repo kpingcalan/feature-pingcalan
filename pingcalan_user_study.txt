@@ -2,7 +2,7 @@ Selected App: AI Gallery (Android Mobile Gallery App)
 
 I chose the AI Gallery app on my Android phone because I use it every day to view, organize, and share my photos. One common frustration I experience is manually sorting thousands of photos or finding specific pictures from long periods, which can be time-consuming and inefficient.
 
-User Story (Agile Format):
+User Story:
 As a mobile user, I want AI to automatically organize my photos by events, people, and locations, so that I can easily find specific pictures and enjoy a more personalized gallery experience.
 
 By integrating this AI-powered feature, the gallery app becomes smarter and more user-friendly. It saves time, reduces the hassle of manual organization, and allows me to quickly access important memories or documents without scrolling endlessly through my photo library.
